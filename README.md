@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="voltarax_website_2_nov — Project Banner" />
+</p>
+
 # Voltarax Web Platform
 
 ## Detailed Summary
